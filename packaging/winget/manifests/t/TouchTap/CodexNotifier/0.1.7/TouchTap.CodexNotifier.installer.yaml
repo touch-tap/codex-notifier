@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+PackageIdentifier: TouchTap.CodexNotifier
+PackageVersion: 0.1.7
+MinimumOSVersion: 10.0.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: codex-notifier.exe
+    PortableCommandAlias: codex-notifier.exe
+Commands:
+  - codex-notifier
+ReleaseDate: 2026-12-12
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/touch-tap/codex-notifier/releases/download/v0.1.7/codex-notifier-x86_64-pc-windows-msvc.zip
+    InstallerSha256: B96D34C7A9A901167EA64118F0104F6E02E4C77C173BC5C6DC393172EAF59550
+  - Architecture: arm64
+    InstallerUrl: https://github.com/touch-tap/codex-notifier/releases/download/v0.1.7/codex-notifier-aarch64-pc-windows-msvc.zip
+    InstallerSha256: 28A2152F2BDDED01C01811FC80CE865AE2EC0715D507691A13D260910AC5DAE8
+ManifestType: installer
+ManifestVersion: 1.28.0

@@ -1,5 +1,5 @@
 {
-    "version": "0.1.6",
+    "version": "0.1.7",
     "description": "Notifier for Codex in the terminal: phone notifications and approvals for OpenAI Codex",
     "homepage": "https://notifierforcodex.com/cli",
     "license": {
@@ -11,12 +11,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/touch-tap/codex-notifier/releases/download/v0.1.6/codex-notifier-x86_64-pc-windows-msvc.zip",
-            "hash": "c9d26fed74db8c6471f6e225411e330b842e70f6af1d484e837b0ba12f133d27"
+            "url": "https://github.com/touch-tap/codex-notifier/releases/download/v0.1.7/codex-notifier-x86_64-pc-windows-msvc.zip",
+            "hash": "b96d34c7a9a901167ea64118f0104f6e02e4c77c173bc5c6dc393172eaf59550"
         },
         "arm64": {
-            "url": "https://github.com/touch-tap/codex-notifier/releases/download/v0.1.6/codex-notifier-aarch64-pc-windows-msvc.zip",
-            "hash": "80ae25cbd653eb92477ffb5213d4245c735190983ed0d23c7f1e216066be0519"
+            "url": "https://github.com/touch-tap/codex-notifier/releases/download/v0.1.7/codex-notifier-aarch64-pc-windows-msvc.zip",
+            "hash": "28a2152f2bdded01c01811fc80ce865ae2ec0715d507691a13d260910ac5dae8"
         }
     },
     "bin": "codex-notifier.exe",
